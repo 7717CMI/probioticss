@@ -1,28 +1,53 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Product Category": {
+      "Probiotic Dietary Supplements": {},
+      "Functional Foods": {},
+      "Functional Beverages": {},
+      "Infant Nutrition / Infant Formula": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Dosage / Delivery Form": {
+      "Tablets": {},
+      "Powders": {},
+      "Capsules": {},
+      "Gummies / Chewables": {},
+      "Liquids / Drops": {},
+      "Sachets / Granules": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Primary Packaging Type": {
+      "Bottles": {},
+      "Blisters & Strips": {},
+      "Jars / Canisters": {},
+      "Sachets": {},
+      "Stick Packs": {},
+      "Bags / Pouches": {},
+      "Unit-dose Vials / Monodose formats": {}
     },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By Consumer Group": {
+      "Infants": {},
+      "Children": {},
+      "Adults": {},
+      "Seniors / Geriatric": {}
+    },
+    "By Health Application": {
+      "Digestive Health": {},
+      "Immune Health": {},
+      "Women's Health": {},
+      "Oral Health": {},
+      "Pediatric Health": {},
+      "Brain / Mood / Gut-Brain": {},
+      "Others (Weight Management, etc.)": {}
+    },
+    "By Distribution Channel": {
+      "Offline": {
+        "Retail Pharmacies": {},
+        "Health & Wellness Stores": {},
+        "Supermarkets / Hypermarkets": {}
+      },
+      "Online / E-commerce": {
+        "Company / Brand Owned Websites": {},
+        "Third Party E-Commerce Websites": {}
+      }
     },
     "By Region": {
       "North America": {
